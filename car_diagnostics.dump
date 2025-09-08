@@ -1,0 +1,6 @@
+[Diagnostic Header]
+Checksum: 0xFA57C4R
+EngineTemp: 92C
+TurboBoost: ENABLED
+Error: Unexpected FLAG Detected
+>>> CTF{DIAG_RACER_2025} <<<
