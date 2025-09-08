@@ -1,0 +1,12 @@
+[BACKUP_START]
+Driver=Lewis Hamilton
+Team=Mercedes
+Points=420
+Flag=CTF{OVERTAKE_MASTER}
+[END_OF_RECORD]
+
+Driver=Max Verstappen
+Team=Red Bull
+Points=421
+BackupCorrupted=TRUE
+Flag=#########
